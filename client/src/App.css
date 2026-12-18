@@ -14,3 +14,9 @@
 .swatch { aspect-ratio: 1; border: 2px solid #ddd3c6; border-radius: 6px; cursor: pointer; }
 
 .reset { margin-top: 14px; padding: 8px 12px; border: 1px solid #ddd3c6; background: transparent; border-radius: 6px; cursor: pointer; }
+.tabs { margin-bottom: 14px; }
+.photo { background: #fffdf9; border: 1px solid #ddd3c6; border-radius: 10px; padding: 12px; }
+.photo-canvas { width: 100%; height: auto; margin-top: 10px; border-radius: 6px; touch-action: none; }
+.hint { color: #7a7068; margin: 10px 0 0; }
+.tools { margin-top: 12px; display: grid; gap: 10px; }
+.tools label { display: grid; gap: 4px; color: #7a7068; }
